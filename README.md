@@ -1,12 +1,11 @@
-## Hi there 👋
 
-# Hey there, I'm Phoo Nge Nge Aung! 👋💻
+# Hey there, I'm Phoo Nge Nge Aung! 
 
-### 🎓 Computer Science Graduate | 💻 Aspiring Software Developer
+### 🎓 Computer Science Graduate | 💻 Data Analyst | BI Developer
 
-Welcome to my GitHub corner! ✨
+Welcome to my GitHub corner! 
 
-## 🌸 About Me
+## About Me
 I'm a Computer Science graduate from the **University of Sunderland**, passionate about software development, problem-solving, and building useful applications. I'm currently growing my skills in backend development and exploring opportunities to start my career in software engineering.
 
 ---
